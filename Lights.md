@@ -34,8 +34,8 @@ All lights are using [WiFiManager](https://github.com/tzapu/WiFiManager) and on 
 ## Lights API
 Lights use the same hue protocol, only that the values are not sent in json, like in hue protocol, but directly in GET request:  
 Example:  
-"http://{light ip}/set?light=1&r=0&g=60&b=255&transitiontime=2000"
-"http://{light ip}/discover"
+```"http://{light ip}/set?light=1&r=0&g=60&b=255&transitiontime=2000"  
+"http://{light ip}/discover"```
 list of arguments that can be passed in url:
 
  - "on": 1 to set light on, 0 to set the light off.
