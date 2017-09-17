@@ -23,7 +23,9 @@ Before to compile the code you must edit `lightsCount` and `pixelCount` variable
 ![neopixel_wiring](https://github.com/mariusmotea/diyHue/raw/master/Images/strip_wiring_to_wemos_d1_mini.jpg)
 
 ## Generic lights
-If your device is factory esp8266 based, then you must specify the pins used in that devices before to compile the code. If you don't know what pins are used or what color is controlled on a pin you can try random with OTA firmware upgrade until all leds are controlled in the correct order.
+If your device is factory esp8266 based, then you must specify the pins used in that devices before to compile the code. If you don't know what pins are used or what color is controlled on a pin you can try random with OTA firmware upgrade until you match the output pin with the correct color.  
+My recommendation is to use MiLight FUT15 bulbs converted to ESP-12S because of hi brightness and good color reproduction.
+![MiLight FUT15](https://github.com/mariusmotea/diyHue/raw/master/Images/MiLight_RGB_CCT_converted_to_ESP-12S.jpg)
 
 ## Connect the light to Wi-Fi network
 All lights are using [WiFiManager](https://github.com/tzapu/WiFiManager) and on power on will broadcast with SSID "New Hue Light". Connect to this network with you phone or computer and browse to [http://192.168.4.1](http://192.168.4.1) . From here you can choose you network and enter the password. After the light is present on your network open the official Hue application and scan for new lights. In case no lights are found check if nmap package is installed.
