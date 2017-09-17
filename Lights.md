@@ -19,7 +19,7 @@ All lights have an internal web gui that can be accesses with any browser and of
  - change any light parameter (bri, color, ct, xy, etc)
 
 ## Neopixels
-Before to compile the code you must edit `lightsCount` and `pixelCount` variables. I recommend to use at last 3 lights, one light at every 20 - 50 leds so you can enjoy the Hue scenes.
+Before to compile the code you must edit `lightsCount` and `pixelCount` variables. I recommend to use at last 3 lights, one light at every 20 - 50 leds so you can enjoy the Hue scenes. Data pin of the leds must be connected to RX pin of the esp8266 board.
 
 ## Generic lights
 If your device is factory esp8266 based, then you must specify the pins used in that devices before to compile the code. If you don't know what pins are used or what color is controlled on a pin you can try random with OTA firmware upgrade until all leds are controlled in the correct order.
