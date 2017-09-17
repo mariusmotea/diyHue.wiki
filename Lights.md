@@ -8,7 +8,8 @@ Supported devices are:
  - SK6812 neopixels
  - WS2812B neopixels
 
-Lot of Wi-Fi lights from the market are esp8266 based and can be used very easy with this project by flashing the firmware with the one provided. Almost all dimmable lights that are not esp8266 based (ex MiLight bulbs) can be converted to wifi with one esp-12s module by connecting the outputs directly to led drivers (picture available). If you decide to convert a MiLight bulb to esp-12s i recommend to use a [micro step down buck converter](https://www.aliexpress.com/item/3pcs-1A-DC-5V-6V-9V-12V-24V-to-3-3V-DC-DC-Step-Down-Buck/32765853201.html?spm=a2g0s.9042311.0.0.kDdB4j) in order to avoid overheating issues.
+Lot of Wi-Fi lights from the market are esp8266 based and can be used very easy with this project by flashing the firmware with the one provided. Almost all dimmable lights that are not esp8266 based (ex MiLight bulbs) can be converted to wifi with one esp-12s module by connecting the outputs directly to led drivers (picture available). If you decide to convert a MiLight bulb to esp-12s i recommend to use a [micro step down buck converter](https://www.aliexpress.com/item/3pcs-1A-DC-5V-6V-9V-12V-24V-to-3-3V-DC-DC-Step-Down-Buck/32765853201.html?spm=a2g0s.9042311.0.0.kDdB4j) in order to avoid overheating issues.  
+All lights are two way synchronized so any change made by 3rd party device will be added also to bridge emulator on first lights group request. By default any light that become unreachable will be marked as unreachable and will be displayed as off. This is because lot of people still use classic light switches.
 
 ## Light GUI
 ![LightGUI](https://github.com/mariusmotea/diyHue/raw/master/Images/lightGUI.png)
