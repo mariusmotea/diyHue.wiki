@@ -31,5 +31,22 @@ My recommendation is to use MiLight FUT15 bulbs converted to ESP-12S because of 
 ## Connect the light to Wi-Fi network
 All lights are using [WiFiManager](https://github.com/tzapu/WiFiManager) and on power on will broadcast with SSID "New Hue Light". Connect to this network with you phone or computer and browse to [http://192.168.4.1](http://192.168.4.1) . From here you can choose you network and enter the password. After the light is present on your network open the official Hue application and scan for new lights. In case no lights are found check if nmap package is installed.
 
+## Lights API
+Lights use the same hue protocol, only that the values are not sent in json, like in hue protocol, but directly in GET request:  
+Example:  
+"http://{light ip}/set?light=1&r=0&g=60&b=255&transitiontime=2000"
+"http://{light ip}/discover"
+list of arguments that can be passed in url:
+
+ - "on": 1 to set light on, 0 to set the light off.
+ - "r", "g", "b": setup light color using rbg values between 0 and 255.
+ - "x" and "y": values between 0.0 and 1.0 to setup light color in CIE chart.
+ - "ct": value between 153 (max warm white) and 500 (max could white) http://en.wikipedia.org/wiki/Mired
+ - hue: value between 0 and 65535, represent the hue of the light.
+ - sat: saturation of the light. 255 is the most saturated and 0 is the least saturated.
+ - bri: brightness of the light, 255 is the maximum brightness, 1 is the minimum, 0 will turn the light on to previews state
+ - transitiontime: duration of the transition from the light’s current state to the new stat. default 4 represent 0.4 seconds.
+ - bri_inc: uncrease or decrease the brightness with a specified value
+
 ## Firmware upgrade
 You can upgrade the firmware very easy with Adruino OTA. Currently i doubt there will be new updates because all hue functions and lot of extra futures are implemented.
