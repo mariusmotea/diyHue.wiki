@@ -11,6 +11,7 @@ Supported devices are:
 Lot of Wi-Fi lights from the market are esp8266 based and can be used very easy with this project by flashing the firmware with the one provided. Almost all dimmable lights that are not esp8266 based (ex MiLight bulbs) can be converted to wifi with one esp-12s module by connecting the outputs directly to led drivers (picture available). If you decide to convert a MiLight bulb to esp-12s i recommend to use a [micro step down buck converter](https://www.aliexpress.com/item/3pcs-1A-DC-5V-6V-9V-12V-24V-to-3-3V-DC-DC-Step-Down-Buck/32765853201.html?spm=a2g0s.9042311.0.0.kDdB4j) in order to avoid overheating issues.
 
 ## Light GUI
+![LightGUI](https://github.com/mariusmotea/diyHue/raw/master/Images/lightGUI.png)
 All lights have an internal web gui that can be accesses with any browser and offer the following option:
  - turn on/off the light
  - set startup option: "Light Off" (default), "Light On" or "Last State" witch will turn on the light automatically just if last time it was on. 
