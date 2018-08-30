@@ -10,9 +10,9 @@
 
 [MiLight Hub](https://github.com/mariusmotea/diyHue/wiki/4.-MiLight-Hub)
 
-[Yeelight](https://github.com/mariusmotea/diyHue/wiki/5.-Hue-Bridge-Lights)
+[Yeelight](https://github.com/mariusmotea/diyHue/wiki/6.-Yeelight)
 
-[Raspbee Module](https://github.com/mariusmotea/diyHue/wiki/5.-Hue-Bridge-Lights)
+[Raspbee Module](https://github.com/mariusmotea/diyHue/wiki/7.-Raspbee-module)
 
 # Additional Functions
 [Alarm](https://github.com/mariusmotea/diyHue/wiki/8.-Alarm)
