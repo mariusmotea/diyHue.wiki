@@ -12,7 +12,7 @@
 
 [Yeelight](https://github.com/mariusmotea/diyHue/wiki/Yeelight)
 
-[Raspbee Module](https://github.com/mariusmotea/diyHue/wiki/7.-Raspbee-module)
+[Raspbee Module](https://github.com/mariusmotea/diyHue/wiki/Raspbee-module)
 
 # Additional Functions
 [Alarm](https://github.com/mariusmotea/diyHue/wiki/8.-Alarm)
