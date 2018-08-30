@@ -19,4 +19,4 @@
 
 [Sensors](https://github.com/mariusmotea/diyHue/wiki/Sensors)
 
-[Hue Entertainment](https://github.com/mariusmotea/diyHue/wiki/10.-Hue-Entertinment)
+[Hue Entertainment](https://github.com/mariusmotea/diyHue/wiki/Hue-Entertinment)
