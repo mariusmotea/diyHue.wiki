@@ -8,7 +8,7 @@
 
 [Ikea Tradfri](https://github.com/mariusmotea/diyHue/wiki/IKEA-Tradfri)
 
-[MiLight Hub](https://github.com/mariusmotea/diyHue/wiki/4.-MiLight-Hub)
+[MiLight Hub](https://github.com/mariusmotea/diyHue/wiki/MiLight-Hub)
 
 [Yeelight](https://github.com/mariusmotea/diyHue/wiki/6.-Yeelight)
 
