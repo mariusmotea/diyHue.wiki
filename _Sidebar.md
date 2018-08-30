@@ -1,5 +1,5 @@
 # Overview
-[Getting Started](https://github.com/mariusmotea/diyHue/wiki/1.-Getting-started)
+[Getting Started](https://github.com/mariusmotea/diyHue/wiki/Getting-started)
 
 # Lights
 [DIY Lights](https://github.com/mariusmotea/diyHue/wiki/DIY-Lights)
