@@ -10,7 +10,7 @@
 
 [MiLight Hub](https://github.com/mariusmotea/diyHue/wiki/MiLight-Hub)
 
-[Yeelight](https://github.com/mariusmotea/diyHue/wiki/6.-Yeelight)
+[Yeelight](https://github.com/mariusmotea/diyHue/wiki/Yeelight)
 
 [Raspbee Module](https://github.com/mariusmotea/diyHue/wiki/7.-Raspbee-module)
 
