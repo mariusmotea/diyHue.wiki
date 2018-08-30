@@ -17,6 +17,6 @@
 # Additional Functions
 [Alarm](https://github.com/mariusmotea/diyHue/wiki/Alarm)
 
-[Sensors](https://github.com/mariusmotea/diyHue/wiki/9.-Sensors)
+[Sensors](https://github.com/mariusmotea/diyHue/wiki/Sensors)
 
 [Hue Entertainment](https://github.com/mariusmotea/diyHue/wiki/10.-Hue-Entertinment)
