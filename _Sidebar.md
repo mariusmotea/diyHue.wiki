@@ -6,7 +6,7 @@
 
 [Hue Bridge Lights](https://github.com/mariusmotea/diyHue/wiki/Hue-Bridge-Lights)
 
-[Ikea Tradfri](https://github.com/mariusmotea/diyHue/wiki/3.-IKEA-Tradfri)
+[Ikea Tradfri](https://github.com/mariusmotea/diyHue/wiki/IKEA-Tradfri)
 
 [MiLight Hub](https://github.com/mariusmotea/diyHue/wiki/4.-MiLight-Hub)
 
