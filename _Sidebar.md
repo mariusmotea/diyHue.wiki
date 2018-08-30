@@ -2,7 +2,7 @@
 [Getting Started](https://github.com/mariusmotea/diyHue/wiki/1.-Getting-started)
 
 # Lights
-[DIY Lights](https://github.com/mariusmotea/diyHue/wiki/2.-Lights)
+[DIY Lights](https://github.com/mariusmotea/diyHue/wiki/DIY-Lights)
 
 [Hue Bridge Lights](https://github.com/mariusmotea/diyHue/wiki/5.-Hue-Bridge-Lights)
 
