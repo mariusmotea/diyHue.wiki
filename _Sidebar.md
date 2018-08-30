@@ -4,7 +4,7 @@
 # Lights
 [DIY Lights](https://github.com/mariusmotea/diyHue/wiki/DIY-Lights)
 
-[Hue Bridge Lights](https://github.com/mariusmotea/diyHue/wiki/5.-Hue-Bridge-Lights)
+[Hue Bridge Lights](https://github.com/mariusmotea/diyHue/wiki/Hue-Bridge-Lights)
 
 [Ikea Tradfri](https://github.com/mariusmotea/diyHue/wiki/3.-IKEA-Tradfri)
 
