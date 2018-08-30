@@ -15,7 +15,7 @@
 [Raspbee Module](https://github.com/mariusmotea/diyHue/wiki/Raspbee-module)
 
 # Additional Functions
-[Alarm](https://github.com/mariusmotea/diyHue/wiki/8.-Alarm)
+[Alarm](https://github.com/mariusmotea/diyHue/wiki/Alarm)
 
 [Sensors](https://github.com/mariusmotea/diyHue/wiki/9.-Sensors)
 
