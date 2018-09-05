@@ -8,5 +8,5 @@ unzip 1ab9b5714852c6810c0a0bfd8c3b5c60a9a15482.zip
 cd mbedtls-1ab9b5714852c6810c0a0bfd8c3b5c60a9a15482/
 wget https://raw.githubusercontent.com/mariusmotea/diyHue/master/BridgeEmulator/ssl_server2_diyhue.c
 make no_test
-gcc -I../mbedtls/include ssl_server2_diyhue.c -o ssl_server2_diyhue -L../mbedtls/library -lmbedtls -lmbedx509 -lmbedcrypto
+gcc -I./include ssl_server2_diyhue.c -o ssl_server2_diyhue -L./library -lmbedtls -lmbedx509 -lmbedcrypto
 ```
