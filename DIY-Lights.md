@@ -25,7 +25,7 @@ All lights have an internal web GUI that can be accesses with any browser and of
 
 ## Flashing the Firmware
 ### Neopixels
-Before compiling the code, you must set the `lightsCount` and `pixelCount` variables. `lightsCount` is the number of virtual lights to create from your NeoPixel strip. `pixelCount` is the number of NeoPixel LED's per light. I recommend to use at last 3 lights, one light at every 20 - 50 LED's so you can enjoy the Hue scenes and Hue Entertainment. The data pin of the LED's must be connected to RX pin of the ESP8266 board. Make sure to disconnect this when uploading or it will fail.
+Before compiling the code, you must set the `lightsCount` and `pixelCount` variables. `lightsCount` is the number of virtual lights to create from your NeoPixel strip. `pixelCount` is the number of NeoPixel LED's per light. `transitionLeds ` variable represent the number of leds used for smooth transition from current light to nearby lights. I recommend to use at last 3 lights, one light at every 20 - 50 LED's so you can enjoy the Hue scenes and Hue Entertainment. The data pin of the LED's must be connected to RX pin of the ESP8266 board. Make sure to disconnect this when uploading or it will fail.
 
 <img src="https://github.com/mariusmotea/diyHue/raw/master/Images/strip_wiring_to_wemos_d1_mini.jpg" alt="neopixel_wiring" width="490" height="277" />
 
@@ -36,7 +36,7 @@ I recommend using the MiLight FUT15 bulbs converted to ESP-12S because of it's h
 <img src="https://github.com/mariusmotea/diyHue/raw/master/Images/MiLight_RGB_CCT_converted_to_ESP-12S.jpg" alt="MiLight FUT15" width="367" height="353" />
 
 ## Connecting the lights to a Wi-Fi network
-All the lights are using [WiFiManager](https://github.com/tzapu/WiFiManager) and on power on will broadcast with SSID "New Hue Light". Connect to this network with you phone or computer and browse to [http://192.168.4.1](http://192.168.4.1) From here you can choose the SSID of the network you would like the light to connect to and enter its password. After the light is present on your network open the official Hue application and scan for new lights. In case no lights are found, check if the nmap package is installed. Note: The app will often say no lights found but the lights will then appear a few seconds after this notification. So be patient! 
+All the lights are using [WiFiManager](https://github.com/tzapu/WiFiManager) and on power on it will broadcast for the first 2 minutes with the SSID set in `light_name` variable (default `Hue .....`). Connect to this network with you phone or computer and browse to [http://192.168.4.1](http://192.168.4.1). Modern computers/phones popup automatically the configuration window. From here you can choose the SSID of the network you would like the light to connect to and enter its password. After the light is present on your network open the official Hue application and scan for new lights. In case no lights are found, check if the nmap package is installed. Note: The app will often say no lights found but the lights will then appear a few seconds after this notification. So be patient! 
 
 ## Lights API
 The lights use the same Hue protocol however, the values are not sent in json, like in the Hue protocol, but directly in GET request:  
