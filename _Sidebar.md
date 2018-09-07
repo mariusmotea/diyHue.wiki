@@ -20,3 +20,5 @@
 [Sensors](https://github.com/mariusmotea/diyHue/wiki/Sensors)
 
 [Hue Entertainment](https://github.com/mariusmotea/diyHue/wiki/Hue-Entertinment)
+
+[Adding Support For Other Devices/Apps(https://github.com/mariusmotea/diyHue/wiki/Adding-support-for-devices-apps)
