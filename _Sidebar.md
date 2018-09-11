@@ -22,3 +22,4 @@
 [Hue Entertainment](https://github.com/mariusmotea/diyHue/wiki/Hue-Entertinment)
 
 [Adding Support for other Devices/Apps](https://github.com/mariusmotea/diyHue/wiki/Adding-support-for-devices-apps)
+[Debug Mode](https://github.com/mariusmotea/diyHue/wiki/Debug)
