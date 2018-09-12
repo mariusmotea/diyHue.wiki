@@ -4,6 +4,8 @@
 ## Installation
 [Host Install](https://github.com/mariusmotea/diyHue/wiki/Host-Install)
 
+[Docker Install](https://github.com/mariusmotea/diyHue/wiki/Docker-Install)
+
 # Lights
 [DIY Lights](https://github.com/mariusmotea/diyHue/wiki/DIY-Lights)
 
