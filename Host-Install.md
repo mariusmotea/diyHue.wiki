@@ -40,5 +40,7 @@ sudo systemctl enable hue-emulator.service
 sudo systemctl start hue-emulator.service
 ```
 
-if you want to disable logging to syslog you must add in systemd file `StandardOutput=null`.
+If you want to disable logging to syslog you must add in systemd file `StandardOutput=null`.
 you can check the service status with ```sudo systemctl status hue-emulator.service ```
+
+Please return to the [getting started](https://github.com/mariusmotea/diyHue/wiki/Getting-started) page for configuration details.
