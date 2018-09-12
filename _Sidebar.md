@@ -1,6 +1,9 @@
 # Overview
 [Getting Started](https://github.com/mariusmotea/diyHue/wiki/Getting-started)
 
+## Installation
+[Host Install](https://github.com/mariusmotea/diyHue/wiki/Host-Install)
+
 # Lights
 [DIY Lights](https://github.com/mariusmotea/diyHue/wiki/DIY-Lights)
 
