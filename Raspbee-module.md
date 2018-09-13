@@ -11,7 +11,7 @@ The Raspbee module is used with Deconz, the software dedicated for this module t
 ## Deconz installation
  -  Execute raspi-config and turn off the serial login as this will conflict with Deconz (do not disable the hardware serial port)
  - Follow the steps from here: https://github.com/dresden-elektronik/deconz-rest-plugin for the deconz.deb package download and installation (no need to install dev package or compile the code)
- - Edit Deconz systemd script to bind on port 8080: ```sudo vim /etc/systemd/system/deconz.service``` replace ```--http-port=80``` with 
+ - Edit Deconz systemd script to bind on port 8080: ```sudo vim /lib/systemd/system/deconz.service``` replace ```--http-port=80``` with 
 ```
 --http-port=8080 --upnp=0 --ws-port=8081
 ```
