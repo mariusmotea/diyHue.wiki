@@ -29,3 +29,5 @@
 [Adding Support for other Devices/Apps](https://github.com/mariusmotea/diyHue/wiki/Adding-support-for-devices-apps)
 
 [Debug Mode](https://github.com/mariusmotea/diyHue/wiki/Debug)
+
+[FAQ](https://github.com/mariusmotea/diyHue/wiki/FAQ)
