@@ -23,6 +23,9 @@ All lights have an internal web GUI that can be accesses with any browser and of
  - Change the scene. This will change also the power on scene
  - Change any light parameter (bri, color, ct, xy, etc)
 
+## Hardware
+We currently have two custom PCBs designed that use Wemos D1 minis as their main processor. One PCB is for driving 12v strips without an integrated driver IC, and the other is for LED strips with WS2812, SK6812 or similar LEDs. These can be found [here](https://github.com/Nikfinn99/diyHue_PCB-Files)
+
 ## Flashing the Firmware
 ### Neopixels
 Before compiling the code, you must set the `lightsCount` and `pixelCount` variables. `lightsCount` is the number of virtual lights to create from your NeoPixel strip. `pixelCount` is the number of NeoPixel LED's per light. `transitionLeds ` variable represent the number of leds used for smooth transition from current light to nearby lights. I recommend to use at last 3 lights, one light at every 20 - 50 LED's so you can enjoy the Hue scenes and Hue Entertainment. The data pin of the LED's must be connected to RX pin of the ESP8266 board. Make sure to disconnect this when uploading or it will fail.
