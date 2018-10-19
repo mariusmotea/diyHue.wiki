@@ -1,6 +1,7 @@
 The Raspbee module is used with Deconz, the software dedicated for this module that provides an API similar to the Hue API
 
 ### ZigBee devices with built in support
+* All type of lights supported by Deconz (maybe all)
 * Tradfri Remote
 * Tradfri Wireless Dimmer
 * Tradfri Motion Sensor
