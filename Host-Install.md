@@ -2,7 +2,7 @@ When installing diyHue directly on the host, you have two installation methods a
 
 #### Automatic install
 Just run the following command to install:  
-`curl -s https://raw.githubusercontent.com/mariusmotea/diyHue/master/BridgeEmulator/easy_install.sh | sudo bash /dev/stdin`
+`curl -s https://raw.githubusercontent.com/diyhue/diyHue/master/BridgeEmulator/easy_install.sh | sudo bash /dev/stdin`
 
 Once complete, diyHue is installed and running. It will also automatically start on boot. diyHue can also be stopped, started and restarted with the following command:
 
@@ -43,4 +43,4 @@ sudo systemctl start hue-emulator.service
 If you want to disable logging to syslog you must add in systemd file `StandardOutput=null`.
 you can check the service status with ```sudo systemctl status hue-emulator.service ```
 
-Please return to the [getting started](https://github.com/mariusmotea/diyHue/wiki/Getting-started) page for configuration details.
+Please return to the [getting started](https://github.com/diyhue/diyHue/wiki/Getting-started) page for configuration details.
