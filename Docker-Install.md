@@ -14,4 +14,4 @@ These commands will run the latest image available, however if you have automate
 
 The mount directory `/mnt/hue-emulator/export/` can be changed to any directory you wish. Backups of the config.json and cert.pem are saved here when changes are made to these files. They are then restored upon container reboot. If you need to make manual changes to these files, do so with the files mounted on the host (rather than the files in the container) and then restart the container to import your changes. To perform a manual export at any time, visit `http://{emualtor ip}/save` If there are no files in the mounted directory then they will be regenerated at container start.
 
-Please return to the [getting started](https://github.com/mariusmotea/diyHue/wiki/Getting-started) page for configuration details.
+Please return to the [getting started](https://github.com/diyhue/diyHue/wiki/Getting-started) page for configuration details.
