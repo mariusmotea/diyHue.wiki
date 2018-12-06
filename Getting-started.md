@@ -5,9 +5,9 @@ It is best to have at least one compatible light ready in order to setup and tes
 ## Install
 Currently we have two installation methods. You can install it directly on the host or install via docker:
 
-[Host Install](https://github.com/mariusmotea/diyHue/wiki/Host-Install)
+[Host Install](https://github.com/diyhue/diyHue/wiki/Host-Install)
 
-[Docker Install](https://github.com/mariusmotea/diyHue/wiki/Docker-Install)
+[Docker Install](https://github.com/diyhue/diyHue/wiki/Docker-Install)
 
 
 ## Configuration
